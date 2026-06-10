@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>DD Editing Studio | VTuber精華剪輯・直播精華・Shorts短影音委託製作</title>
+    <meta name="description" content="專業影片剪輯師 DD 的個人作品集網站。專注提供 VTuber 精華剪輯、直播精華、Shorts 短影音製作委託。高留存、節奏感強，提供夏日包月優惠與長期合作方案。">
+    <meta name="keywords" content="VTuber剪輯, 直播精華剪輯, Shorts剪輯, YouTube剪輯師, 影片剪輯委託, 精華影片製作">
+    <meta name="author" content="DD">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="DD Editing Studio | 專業影片剪輯委託">
+    <meta property="og:description" content="專注於 VTuber、直播精華與 Shorts 製作，將數小時直播濃縮成高觀看、高留存的精彩內容。">
+    <meta property="og:image" content="hero-bg.jpg"> <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        // Tailwind CSS 專屬創作者黑金配色定義
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        darkSlate: '#0F0F12',   // 主視覺深黑色背景
+                        cardBg: '#1A1A22',      // 卡片區塊深灰背景
+                        creamWhite: '#F4F4F6',  // 米白色文字
+                        bronzeGold: '#D4AF37',  // 頂級點綴棕金色
+                        bronzeHover: '#B8962E', // 按鈕懸停色
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans TC', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #0F0F12; color: #F4F4F6; }
+        /* 網頁背景：模擬 Premiere Pro / AE 的精密點陣剪輯格線 */
+        .timeline-grid {
+            background-image: radial-gradient(rgba(212, 175, 55, 0.08) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+    </style>
+</head>
+<body class="timeline-grid">
+
+    <header class="sticky top-0 z-50 bg-darkSlate/80 backdrop-blur-md border-b border-bronzeGold/10 px-4 lg:px-8 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <a href="#top" class="text-xl font-bold tracking-wider text-bronzeGold">DD Editing Studio</a>
+                <span id="job-status" class="flex items-center bg-green-500/10 text-green-400 text-xs px-2.5 py-1 rounded-full border border-green-500/20 font-medium cursor-pointer" title="點擊可查看說明">
+                    <span class="w-2 h-2 bg-green-500 rounded-full mr-1.5 animate-pulse"></span>
+                    🟢 開放接案
+                </span>
+            </div>
+            
+            <nav class="hidden md:flex space-x-6 text-sm font-medium text-gray-400">
+                <a href="#services" class="hover:text-bronzeGold transition">服務項目</a>
+                <a href="#summer-sale" class="hover:text-bronzeGold transition">夏日優惠</a>
+                <a href="#portfolio" class="hover:text-bronzeGold transition">精選作品</a>
+                <a href="#partner" class="hover:text-bronzeGold transition">長期合作</a>
+                <a href="#workflow" class="hover:text-bronzeGold transition">委託流程</a>
+                <a href="#faq" class="hover:text-bronzeGold transition">常見問題</a>
+            </nav>
+
+            <a href="#contact" class="hidden md:inline-block bg-bronzeGold hover:bg-bronzeHover text-darkSlate font-bold px-5 py-2 rounded text-sm transition shadow-lg shadow-bronzeGold/10">立即委託</a>
+        </div>
+    </header>
+
+    <div id="top"></div>
+
+    <section class="relative min-h-[85vh] flex items-center justify-center px-4 overflow-hidden border-b border-bronzeGold/5">
+        <div class="absolute inset-0 opacity-5 pointer-events-none flex flex-col justify-between py-20">
+            <div class="w-full h-px bg-bronzeGold"></div>
+            <div class="w-full h-px bg-bronzeGold"></div>
+            <div class="w-full h-px bg-bronzeGold"></div>
+        </div>
+        
+        <div class="max-w-4xl text-center z-10 space-y-6">
+            <div class="inline-flex items-center space-x-2 text-xs text-bronzeGold tracking-widest uppercase border border-bronzeGold/20 px-3 py-1 rounded-full bg-bronzeGold/5">
+                <i class="fa-solid fa-clapperboard"></i> <span>VTuber精華 ｜ 直播精華 ｜ Shorts短影音製作</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
+                讓觀眾在 <span class="text-bronzeGold">30 秒內</span>愛上你的內容
+            </h1>
+            <p class="text-gray-400 text-base md:text-xl max-w-2xl mx-auto font-light leading-relaxed">
+                專注於 VTuber、直播精華與 Shorts 製作，將數小時直播濃縮成高觀看、高留存的精彩影片。
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#contact" class="w-full sm:w-auto bg-bronzeGold hover:bg-bronzeHover text-darkSlate text-center font-bold px-8 py-3.5 rounded transition shadow-xl shadow-bronzeGold/20">立即委託</a>
+                <a href="#portfolio" class="w-full sm:w-auto border border-gray-600 hover:border-bronzeGold text-center font-medium px-8 py-3.5 rounded transition">查看作品</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 bg-cardBg/30 border-b border-bronzeGold/5 text-center">
+        <p class="text-xs text-gray-500 uppercase tracking-widest mb-6">合作夥伴與目標客群</p>
+        <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-40 grayscale hover:grayscale-0 transition duration-300">
+            <span class="font-semibold tracking-wider text-xl">✨ VTuber 創作者</span>
+            <span class="font-semibold tracking-wider text-xl">🎙️ 實況主夥伴</span>
+            <span class="font-semibold tracking-wider text-xl">🎬 YouTuber 頻道</span>
+            <span class="font-semibold tracking-wider text-xl">🎧 Podcast 播客</span>
+        </div>
+    </section>
+
+    <section id="services" class="py-20 px-4 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16 space-y-2">
+            <h2 class="text-3xl font-bold tracking-tight">服務項目與方案價格</h2>
+            <p class="text-gray-400 text-sm">規格透明、精準收費，降低來回溝通成本。</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 items-start">
+            <div class="bg-cardBg border border-bronzeGold/10 rounded-xl p-6 md:p-8 space-y-6 shadow-xl">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-bronzeGold/10 rounded flex items-center justify-center text-bronzeGold text-xl"><i class="fa-solid fa-film"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold">長精華剪輯</h3>
+                        <p class="text-xs text-gray-400">適用：VTuber、遊戲實況、雜談直播、活動紀錄</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-3 pt-2">
+                    <div class="flex justify-between items-center bg-darkSlate/50 p-3 rounded border border-gray-800"><span class="text-sm">A 方案 (5分鐘內)</span><span class="text-bronzeGold font-bold">NT$ 2,000</span></div>
+                    <div class="flex justify-between items-center bg-darkSlate/50 p-3 rounded border border-gray-800"><span class="text-sm">B 方案 (10分鐘內)</span><span class="text-bronzeGold font-bold">NT$ 3,900</span></div>
+                    <div class="flex justify-between items-center bg-darkSlate/50 p-3 rounded border border-gray-800"><span class="text-sm">C 方案 (15分鐘內)</span><span class="text-bronzeGold font-bold">NT$ 5,800</span></div>
+                    <div class="flex justify-between items-center bg-darkSlate/50 p-3 rounded border border-gray-800"><span class="text-sm">D 方案 (20分鐘內)</span><span class="text-bronzeGold font-bold">NT$ 7,700</span></div>
+                </div>
+
+                <div class="border-t border-gray-800 pt-4 space-y-2 text-sm text-gray-400">
+                    <p class="font-medium text-creamWhite text-xs tracking-wider uppercase mb-2"><i class="fa-solid fa-plus text-bronzeGold mr-1"></i> 可選加購項目</p>
+                    <div class="flex justify-between"><span>加購宣傳預告片 (15~30秒)</span><span class="text-creamWhite">+ NT$ 100</span></div>
+                    <div class="flex justify-between"><span>高點閱率封面設計</span><span class="text-creamWhite">+ NT$ 200</span></div>
+                    <p class="text-xs text-gray-500 pt-2"><i class="fa-solid fa-circle-info mr-1"></i> 備註：若影片內容超過 2 位講者，每增加 1 人加收 NT$ 300（多軌音訊/字幕工本費），上限共 4 人。</p>
+                </div>
+            </div>
+
+            <div class="bg-cardBg border border-bronzeGold/10 rounded-xl p-6 md:p-8 space-y-6 shadow-xl">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-bronzeGold/10 rounded flex items-center justify-center text-bronzeGold text-xl"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <div>
+                        <h3 class="text-xl font-bold">Shorts 短影音精華</h3>
+                        <p class="text-xs text-gray-400">搶佔 TikTok、Shorts、Reels 行動演算法紅利</p>
+                    </div>
+                </div>
+
+                <div class="space-y-3 pt-2">
+                    <div class="flex justify-between items-center bg-darkSlate/50 p-4 rounded border border-gray-800">
+                        <div>
+                            <span class="text-sm font-medium block">A 方案</span>
+                            <span class="text-xs text-gray-400">影片長度 1 分 30 秒內</span>
+                        </div>
+                        <span class="text-bronzeGold font-bold text-lg">NT$ 700</span>
+                    </div>
+                    <div class="flex justify-between items-center bg-darkSlate/50 p-4 rounded border border-gray-800">
+                        <div>
+                            <span class="text-sm font-medium block">B 方案</span>
+                            <span class="text-xs text-gray-400">影片長度 3 分鐘內</span>
+                        </div>
+                        <span class="text-bronzeGold font-bold text-lg">NT$ 1,400</span>
+                    </div>
+                </div>
+
+                <div class="bg-bronzeGold/5 border border-bronzeGold/20 rounded p-4 text-xs text-gray-400 leading-relaxed">
+                    <p class="font-semibold text-bronzeGold mb-1"><i class="fa-solid fa-bolt mr-1"></i> 短影音黃金配置：</p>
+                    全方案皆內含吸睛動態花式字幕、高快節奏卡點迷因、動態縮放音效，全面拉高完看留存率。
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="summer-sale" class="py-20 px-4 bg-gradient-to-b from-darkSlate via-cardBg/50 to-darkSlate border-y border-bronzeGold/10">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center mb-12 space-y-2">
+                <span class="text-xs font-bold tracking-widest text-bronzeGold uppercase bg-bronzeGold/10 px-3 py-1 rounded-full border border-bronzeGold/20"><i class="fa-solid fa-fire mr-1"></i> 限時包月大特惠</span>
+                <h2 class="text-3xl font-bold">2026 夏日 Shorts 包月優惠專案</h2>
+                <p class="text-gray-400 text-sm">活動時間：6 月至 9 月限時限量 ｜ 穩定產出，維持評級權重！</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="bg-darkSlate border-2 border-bronzeGold/30 hover:border-bronzeGold transition rounded-xl p-6 relative overflow-hidden flex flex-col justify-between shadow-2xl">
+                    <div class="absolute top-0 right-0 bg-bronzeGold text-darkSlate text-xs font-bold px-3 py-1 uppercase tracking-wider rounded-bl">現省 NT$ 800</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-bronzeGold">A 方案 (輕量常規)</h3>
+                        <p class="text-xs text-gray-400 mt-1">可預約月份：6月、7月、8月、9月</p>
+                        <ul class="my-6 space-y-2.5 text-sm text-gray-300">
+                            <li><i class="fa-solid fa-check text-bronzeGold mr-2"></i> 每月穩定產出 <strong>4 部 Shorts</strong></li>
+                            <li><i class="fa-solid fa-check text-bronzeGold mr-2"></i> 專屬合約保障，可提前預約排程</li>
+                            <li><i class="fa-solid fa-check text-bronzeGold mr-2"></i> 打造穩定頻道的基礎流量</li>
+                        </ul>
+                    </div>
+                    <div class="border-t border-gray-800 pt-4 mt-4 flex justify-between items-end">
+                        <div><span class="text-xs text-gray-500 line-through">原價 NT$ 2,800</span><span class="block text-2xl font-black text-creamWhite">NT$ 2,000</span></div>
+                        <a href="#contact" class="bg-bronzeGold text-darkSlate font-bold px-4 py-2 rounded text-xs transition hover:bg-white">預約此方案</a>
+                    </div>
+                </div>
+
+                <div class="bg-darkSlate border-2 border-bronzeGold hover:border-bronzeGold transition rounded-xl p-6 relative overflow-hidden flex flex-col justify-between shadow-2xl shadow-bronzeGold/5">
+                    <div class="absolute top-0 right-0 bg-red-500 text-white text-xs font-bold px-3 py-1 uppercase tracking-wider rounded-bl">現省 NT$ 1,600</div>
+                    <div>
+                        <h3 class="text-xl font-bold text-bronzeGold">B 方案 (高頻霸榜)</h3>
+                        <p class="text-xs text-gray-400 mt-1">可預約月份：7月、8月、9月</p>
+                        <ul class="my-6 space-y-2.5 text-sm text-gray-300">
+                            <li><i class="fa-solid fa-check text-bronzeGold mr-2"></i> 每月高頻產出 <strong>8 部 Shorts</strong></li>
+                            <li><i class="fa-solid fa-check text-bronzeGold mr-2"></i> 享有工作室全檔期最高優先保留權</li>
+                            <li><i class="fa-solid fa-check text-bronzeGold mr-2"></i> 剪輯風格深度契合、持續調優</li>
+                        </ul>
+                    </div>
+                    <div class="border-t border-gray-800 pt-4 mt-4 flex justify-between items-end">
+                        <div><span class="text-xs text-gray-500 line-through">原價 NT$ 5,600</span><span class="block text-2xl font-black text-creamWhite">NT$ 4,000</span></div>
+                        <a href="#contact" class="bg-bronzeGold text-darkSlate font-bold px-4 py-2 rounded text-xs transition hover:bg-white">預約此方案</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="py-20 px-4 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-2">
+            <h2 class="text-3xl font-bold">精選剪輯作品集</h2>
+            <p class="text-gray-400 text-sm">支持無刷新的動態分類篩選，點擊觀看實際剪輯樣式。</p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-2 mb-8 text-xs md:text-sm">
+            <button onclick="filterPortfolio('all', this)" class="portfolio-btn bg-bronzeGold text-darkSlate font-bold px-4 py-2 rounded transition">全部作品</button>
+            <button onclick="filterPortfolio('vtuber', this)" class="portfolio-btn bg-cardBg text-gray-400 hover:text-bronzeGold px-4 py-2 rounded transition">VTuber 精華</button>
+            <button onclick="filterPortfolio('shorts', this)" class="portfolio-btn bg-cardBg text-gray-400 hover:text-bronzeGold px-4 py-2 rounded transition">Shorts 精華</button>
+            <button onclick="filterPortfolio('long', this)" class="portfolio-btn bg-cardBg text-gray-400 hover:text-bronzeGold px-4 py-2 rounded transition">長影片剪輯</button>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="portfolio-item vtuber bg-cardBg border border-gray-800 rounded-lg overflow-hidden group hover:border-bronzeGold/50 transition duration-300">
+                <div class="aspect-video bg-black/40 relative flex items-center justify-center overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                    <i class="fa-solid fa-play text-4xl text-bronzeGold opacity-80 group-hover:scale-110 transition duration-300"></i>
+                </div>
+                <div class="p-4 space-y-2">
+                    <span class="text-[10px] text-bronzeGold font-bold uppercase tracking-wider bg-bronzeGold/10 px-2 py-0.5 rounded">VTuber 精華</span>
+                    <h4 class="font-bold text-sm text-creamWhite group-hover:text-bronzeGold transition">【VTuber精華】爆笑連動！驚天反轉名場面剪輯</h4>
+                    <p class="text-xs text-gray-500 line-clamp-2">此欄位預留日後上傳成果後的 YouTube 嵌入位置與作品詳細文字描述。</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item shorts bg-cardBg border border-gray-800 rounded-lg overflow-hidden group hover:border-bronzeGold/50 transition duration-300">
+                <div class="aspect-video bg-black/40 relative flex items-center justify-center overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                    <i class="fa-solid fa-play text-4xl text-bronzeGold opacity-80 group-hover:scale-110 transition duration-300"></i>
+                </div>
+                <div class="p-4 space-y-2">
+                    <span class="text-[10px] text-bronzeGold font-bold uppercase tracking-wider bg-bronzeGold/10 px-2 py-0.5 rounded">Shorts 精華</span>
+                    <h4 class="font-bold text-sm text-creamWhite group-hover:text-bronzeGold transition">【Shorts】直式全螢幕卡點音效短影音範例</h4>
+                    <p class="text-xs text-gray-500 line-clamp-2">針對行動裝置設計的高留存率節奏剪輯，優化爆款點閱率。</p>
+                </div>
+            </div>
+
+            <div class="portfolio-item long bg-cardBg border border-gray-800 rounded-lg overflow-hidden group hover:border-bronzeGold/50 transition duration-300">
+                <div class="aspect-video bg-black/40 relative flex items-center justify-center overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent opacity-60"></div>
+                    <i class="fa-solid fa-play text-4xl text-bronzeGold opacity-80 group-hover:scale-110 transition duration-300"></i>
+                </div>
+                <div class="p-4 space-y-2">
+                    <span class="text-[10px] text-bronzeGold font-bold uppercase tracking-wider bg-bronzeGold/10 px-2 py-0.5 rounded">長影片剪輯</span>
+                    <h4 class="font-bold text-sm text-creamWhite group-hover:text-bronzeGold transition">【活動紀錄】大型工商直播多機位流暢轉場正片</h4>
+                    <p class="text-xs text-gray-500 line-clamp-2">包含複雜轉場、綜藝花字編排、完整故事線動態重組展現。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="partner" class="py-20 px-4 bg-cardBg/40 border-t border-bronzeGold/5">
+        <div class="max-w-4xl mx-auto bg-cardBg border border-bronzeGold/10 rounded-2xl p-8 md:p-12 grid md:grid-cols-5 gap-8 items-center shadow-xl">
+            <div class="md:col-span-3 space-y-4">
+                <h2 class="text-2xl md:text-3xl font-bold tracking-tight">尋找長期合作夥伴</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    適合穩定產出企劃的 VTuber、實況主、YouTuber 與 Podcast 創作者。把時間留給開台與創作，剪輯的事交給 DD 幫你自動化運作。
+                </p>
+                <div class="grid grid-cols-2 gap-3 text-xs md:text-sm pt-2">
+                    <div class="flex items-center text-gray-300"><i class="fa-solid fa-star text-bronzeGold mr-2 text-xs"></i> Shorts 配合更優惠</div>
+                    <div class="flex items-center text-gray-300"><i class="fa-solid fa-calendar text-bronzeGold mr-2 text-xs"></i> 委託費用支援月結</div>
+                    <div class="flex items-center text-gray-300"><i class="fa-solid fa-gift text-bronzeGold mr-2 text-xs"></i> 長影片免費附預告</div>
+                    <div class="flex items-center text-gray-300"><i class="fa-solid fa-hourglass-start text-bronzeGold mr-2 text-xs"></i> VIP 優先排程與保留</div>
+                </div>
+            </div>
+            <div class="md:col-span-2 text-center border-t md:border-t-0 md:border-l border-gray-800 pt-6 md:pt-0 md:pl-6">
+                <p class="text-xs text-gray-400 mb-2">需要每個月穩定出片？</p>
+                <a href="#contact" class="inline-block bg-transparent hover:bg-bronzeGold text-bronzeGold hover:text-darkSlate border border-bronzeGold font-bold px-6 py-3 rounded transition w-full text-sm">洽詢長期合作方案</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="workflow" class="py-20 px-4 max-w-5xl mx-auto">
+        <div class="text-center mb-16 space-y-2">
+            <h2 class="text-3xl font-bold">委託與製作流程</h2>
+            <p class="text-gray-400 text-sm">標準化合約與對接，流程公開，保障雙方權益。</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="bg-cardBg border border-gray-800 p-5 rounded-lg relative">
+                <span class="absolute top-3 right-4 text-3xl font-black text-bronzeGold/10">01</span>
+                <h4 class="font-bold text-bronzeGold mb-1">私訊聯絡</h4>
+                <p class="text-xs text-gray-400">私訊 Discord 帳號（imdd0301）進行基本需求與檔期洽詢。</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 p-5 rounded-lg relative">
+                <span class="absolute top-3 right-4 text-3xl font-black text-bronzeGold/10">02</span>
+                <h4 class="font-bold text-bronzeGold mb-1">素材提供</h4>
+                <p class="text-xs text-gray-400">提供直播連結、雲端影片原檔或您指定的精華亮點時間軸。</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 p-5 rounded-lg relative">
+                <span class="absolute top-3 right-4 text-3xl font-black text-bronzeGold/10">03</span>
+                <h4 class="font-bold text-bronzeGold mb-1">需求確認</h4>
+                <p class="text-xs text-gray-400">告知您理想的成片目標長度、預期呈現風格及是否加購封面。</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 p-5 rounded-lg relative">
+                <span class="absolute top-3 right-4 text-3xl font-black text-bronzeGold/10">04</span>
+                <h4 class="font-bold text-bronzeGold mb-1">合約與款項</h4>
+                <p class="text-xs text-gray-400">簽署簡易合約並完成銀行轉帳付款（工作室採先付款後製作）。</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 p-5 rounded-lg relative">
+                <span class="absolute top-3 right-4 text-3xl font-black text-bronzeGold/10">05</span>
+                <h4 class="font-bold text-bronzeGold mb-1">初版粗剪</h4>
+                <p class="text-xs text-gray-400">交付第一版粗剪正片，初步確認整體剪輯方向與主體節奏。</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 p-5 rounded-lg relative">
+                <span class="absolute top-3 right-4 text-3xl font-black text-bronzeGold/10">06</span>
+                <h4 class="font-bold text-bronzeGold mb-1">細微雙修</h4>
+                <p class="text-xs text-gray-400">方案均提供 2 次免費的細節微調（如錯字校正、音量增減）。</p>
+            </div>
+            <div class="bg-cardBg border border-gray-800 p-5 rounded-lg relative">
+                <span class="absolute top-3 right-4 text-3xl font-black text-bronzeGold/10">07</span>
+                <h4 class="font-bold text-bronzeGold mb-1">正式交件</h4>
+                <p class="text-xs text-gray-400">交付高畫質影片正式雲端連結，並愉快結案，展開後續長合。</p>
+            </div>
+            <div class="bg-bronzeGold/5 border border-bronzeGold/20 p-5 rounded-lg flex flex-col justify-center items-center text-center">
+                <p class="text-xs font-bold text-bronzeGold mb-1">🎬 立刻開啟第一案</p>
+                <a href="#contact" class="text-xs text-white underline hover:text-bronzeGold transition">前往底部聯幕專區 ➔</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 px-4 bg-cardBg/20 border-t border-bronzeGold/5">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-12 space-y-2">
+                <h2 class="text-3xl font-bold">常見問題 FAQ</h2>
+                <p class="text-gray-400 text-sm">委託合作前，可先在此了解細節規範。</p>
+            </div>
+
+            <div class="space-y-4">
+                <div class="bg-cardBg border border-gray-800 rounded-lg p-5">
+                    <h4 class="font-bold text-sm text-creamWhite mb-2"><span class="text-bronzeGold mr-2">Q:</span> 需要提供什麼素材？</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed pl-6">A: 需要提供您的直播隨選影片連結或原檔下載碼。建議附上時間軸、指定 BGM 或是您習慣使用的個人貼圖素材包，能讓影片更具辨識度。</p>
+                </div>
+                <div class="bg-cardBg border border-gray-800 rounded-lg p-5">
+                    <h4 class="font-bold text-sm text-creamWhite mb-2"><span class="text-bronzeGold mr-2">Q:</span> 沒有提供時間軸怎麼辦？</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed pl-6">A: 請放心！DD 可以幫您做全篇通盤代看、過濾並抓取精彩高光亮點，此項服務將加收 NT$ 300 尋找亮點工本費（*長期合作夥伴享全免收優惠*）。</p>
+                </div>
+                <div class="bg-cardBg border border-gray-800 rounded-lg p-5">
+                    <h4 class="font-bold text-sm text-creamWhite mb-2"><span class="text-bronzeGold mr-2">Q:</span> 剪輯製作時間大約要多久？接急件嗎？</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed pl-6">A: 長精華常規製作天數為 7~14 個工作天；Shorts 短影音為 5~7 個工作天。為了嚴格維持交件的極致觀看品質，<strong>本工作室不接收任何加錢急件</strong>，請創作者們提早預約。</p>
+                </div>
+                <div class="bg-cardBg border border-gray-800 rounded-lg p-5">
+                    <h4 class="font-bold text-sm text-creamWhite mb-2"><span class="text-bronzeGold mr-2">Q:</span> 影片成片出來後可以修改幾次？</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed pl-6">A: 所有基礎方案皆附贈 2 次免費的細節小修改（例如錯字修正、單一音效增減）。若後續有非結構、大工程的額外推翻修改，每次酌收 NT$ 200 修改費用。</p>
+                </div>
+                <div class="bg-cardBg border border-gray-800 rounded-lg p-5">
+                    <h4 class="font-bold text-sm text-creamWhite mb-2"><span class="text-bronzeGold mr-2">Q:</span> 接受哪些付款方式？</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed pl-6">A: 目前統一採用「銀行金融轉帳」付款。常規件採一次付清、先付款後開始排程製作。</p>
+                </div>
+                <div class="bg-cardBg border border-gray-800 rounded-lg p-5">
+                    <h4 class="font-bold text-sm text-creamWhite mb-2"><span class="text-bronzeGold mr-2">Q:</span> 多人連動、連播需要加價嗎？</h4>
+                    <p class="text-xs text-gray-400 leading-relaxed pl-6">A: 單支影片內容中若出現超過兩位講者（因多軌音訊辨識與上花字字幕工程繁雜），每增加一人加收 NT$ 300，單片人數上限為四人。</p>
+                </div>
+            </div>
+
+            <div class="mt-8 bg-red-500/5 border border-red-500/20 rounded-xl p-5 text-xs text-gray-400 leading-relaxed">
+                <h5 class="font-bold text-red-400 text-sm mb-1.5"><i class="fa-solid fa-triangle-exclamation mr-1"></i> 退款政策與終止須知</h5>
+                若於付款排程、製作中途因委託方原因要求解除合約：一律退還委託款項之 50%，其餘 50% 則保留作為剪輯師已排程與投入之時間成本。請於付款前務必確認需求。
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 max-w-5xl mx-auto border-t border-bronzeGold/5">
+        <p class="text-center text-xs text-bronzeGold tracking-widest uppercase mb-2">Social Proof // 社群好評</p>
+        <h3 class="text-center text-2xl font-bold mb-12">創作者夥伴們的真心實感推薦</h3>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-cardBg p-6 rounded-lg border border-gray-800">
+                <p class="text-xs text-gray-400 italic">「自從把 Shorts 包月全部打包丟給 DD 處理後，頻道的觀看留存率直線飆升，卡點跟節奏迷因抓得太懂觀眾了！」</p>
+                <div class="mt-4 flex items-center space-x-2"><div class="w-6 h-6 bg-bronzeGold/20 rounded-full"></div><span class="text-xs font-medium text-creamWhite">－ 某熱門遊戲實況主</span></div>
+            </div>
+            <div class="bg-cardBg p-6 rounded-lg border border-gray-800">
+                <p class="text-xs text-gray-400 italic">「多人連動的字幕顏色跟角色辨識做得非常到位，不需要創作者心累對稿，大推這家工作室，交件效率極快！」</p>
+                <div class="mt-4 flex items-center space-x-2"><div class="w-6 h-6 bg-bronzeGold/20 rounded-full"></div><span class="text-xs font-medium text-creamWhite">－ 台灣個人勢 VTuber</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 bg-gradient-to-t from-darkSlate via-cardBg/40 to-darkSlate border-t border-bronzeGold/5">
+        <div class="max-w-3xl mx-auto flex flex-col md:flex-row items-center gap-8">
+            <div class="w-32 h-32 bg-bronzeGold/10 border-2 border-bronzeGold rounded-full flex-shrink-0 flex items-center justify-center text-5xl text-bronzeGold font-bold shadow-lg shadow-bronzeGold/15">DD</div>
+            <div class="space-y-3">
+                <h3 class="text-xl font-bold tracking-wide">Behind the Timeline // 關於 DD</h3>
+                <p class="text-sm text-gray-400 leading-relaxed font-light">
+                    我是 DD，一個深諳網路迷因與演算法完看率的專業剪輯師。專注於 VTuber 精華剪輯、實況直播亮點與 Shorts 直式短影音製作。擅長將繁長、零碎的實況內容重組濃縮，轉化成高互動、具有高擴散力的社群爆點。
+                </p>
+                <p class="text-sm text-gray-400 leading-relaxed font-light">
+                    目前持續為多位線上創作者穩定產出優質影片。本工作室開放接收單件委託與長期合作夥伴洽詢，歡迎隨時聯絡！
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-20 px-4 bg-darkSlate border-t border-bronzeGold/20 text-center relative overflow-hidden">
+        <div class="max-w-2xl mx-auto z-10 relative space-y-6">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-creamWhite">準備好讓你的頻道爆發成長了嗎？</h2>
+            <p class="text-gray-400 text-sm max-w-md mx-auto">歡迎點擊下方 Discord 或複製帳號直接私訊，搶先預約本月極限量的剪輯檔期。</p>
+            
+            <div class="bg-cardBg border border-gray-800 rounded-xl p-6 max-w-md mx-auto text-left space-y-3 shadow-2xl">
+                <div class="flex items-center space-x-3 text-sm">
+                    <i class="fa-brands fa-discord text-xl text-blue-400 w-6 text-center"></i>
+                    <span class="text-gray-400">Discord:</span> 
+                    <strong class="text-creamWhite select-all bg-darkSlate/80 px-2 py-0.5 rounded border border-gray-800">imdd0301</strong>
+                </div>
+                <div class="flex items-center space-x-3 text-sm">
+                    <i class="fa-solid fa-envelope text-xl text-bronzeGold w-6 text-center"></i>
+                    <span class="text-gray-400">Email:</span> 
+                    <a href="mailto:dditsme00@gmail.com" class="text-creamWhite hover:underline">dditsme00@gmail.com</a>
+                </div>
+                <div class="flex items-center space-x-3 text-sm">
+                    <i class="fa-solid fa-clock text-xl text-green-400 w-6 text-center"></i>
+                    <span class="text-gray-400">服務時間:</span> 
+                    <span class="text-creamWhite">週一至週六 08:00 ~ 21:00</span>
+                </div>
+            </div>
+
+            <div class="pt-2">
+                <a href="https://discord.com/" target="_blank" class="inline-block bg-bronzeGold hover:bg-bronzeHover text-darkSlate font-black px-10 py-4 rounded-lg transition text-base shadow-xl shadow-bronzeGold/20 transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-discord mr-2"></i> 立即發起聯絡委託
+                </a>
+            </div>
+            
+            <p class="text-[10px] text-gray-600 pt-12">© 2026 DD Editing Studio. All Rights Reserved. Adaptive Hosting on GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <script>
+        /**
+         * 作品集動態篩選機制 (免刷新、相容靜態託管環境)
+         */
+        function filterPortfolio(category, buttonElement) {
+            // 1. 還原所有按鈕的初始外觀狀態
+            const buttons = document.querySelectorAll('.portfolio-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-bronzeGold', 'text-darkSlate', 'font-bold');
+                btn.classList.add('bg-cardBg', 'text-gray-400');
+            });
+            
+            // 2. 激活當前被選取的按鈕高亮
+            buttonElement.classList.remove('bg-cardBg', 'text-gray-400');
+            buttonElement.classList.add('bg-bronzeGold', 'text-darkSlate', 'font-bold');
+
+            // 3. 過濾卡片物件
+            const items = document.querySelectorAll('.portfolio-item');
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                    // 增加淡入動畫效果
+                    item.style.opacity = '0';
+                    setTimeout(() => item.style.opacity = '1', 50);
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        /**
+         * 可選：日後可以用來讓接案狀態點擊時彈出提示小彩蛋
+         */
+        document.getElementById('job-status').addEventListener('click', function() {
+            alert('DD 剪輯工作室目前收件順暢！長期包月合作夥伴享有檔期絕對優先保留權，歡迎加 Discord 討論。');
+        });
+    </script>
+</body>
+</html>
